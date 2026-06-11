@@ -1,0 +1,5 @@
+//Version Config
+ext {
+    appVersionCode = 18
+    appVersionName = "1.1.16"
+}
